@@ -1,0 +1,104 @@
+:root {
+  /* Primitive colors */
+  --color-slate-50: #F8FAFC;
+  --color-slate-100: #F1F5F9;
+  --color-slate-200: #E2E8F0;
+  --color-slate-600: #475569;
+  --color-slate-900: #0F172A;
+
+  --color-blue-50: #EFF6FF;
+  --color-blue-500: #0EA5E9;
+  --color-blue-600: #0284C7;
+  
+  --color-emerald-50: #ECFDF5;
+  --color-emerald-500: #10B981;
+
+  --color-coral-500: #F43F5E;
+
+  /* Semantic */
+  --bg-app: var(--color-slate-50);
+  --bg-surface: #FFFFFF;
+  --text-primary: var(--color-slate-900);
+  --text-secondary: var(--color-slate-600);
+  --border-subtle: var(--color-slate-200);
+
+  /* Semantic Action */
+  --accent-main: var(--color-blue-600);
+  --accent-hover: var(--color-blue-500);
+  --success-main: var(--color-emerald-500);
+  
+  /* Layout & Metrics */
+  --font-display: "Fraunces", serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-mono: "Fira Code", monospace;
+  
+  --shadow-soft: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --radius-card: 1rem;       /* 16px */
+  --radius-button: 0.75rem;  /* 12px */
+  
+  --transition-smooth: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Typography Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+
+  /* Component specific mappings */
+  --upload-border: var(--border-subtle);
+  --upload-border-active: var(--accent-main);
+  --upload-bg: var(--bg-surface);
+  --tab-active-bg: var(--color-blue-50);
+  --tab-active-border: var(--accent-main);
+  --table-header-bg: var(--color-slate-100);
+  --table-row-hover: var(--color-slate-50);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+

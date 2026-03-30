@@ -1,0 +1,5 @@
+flask==3.1.*
+bibtexparser==1.4.*
+pandas==2.2.*
+openpyxl==3.1.*
+networkx==3.4.*
